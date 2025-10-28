@@ -1,0 +1,138 @@
+.contactPromo {
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    margin: 3rem auto;
+    padding: 0;
+    max-width: 1200px;
+    display: flex;
+    height: 200px;
+    overflow: hidden;
+  }
+  
+  .contactLeft {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 1rem;
+  }
+  
+  .phoneContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .phoneIcon {
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .phoneNumber {
+    font-size: 1.4rem;
+    color: #000;
+    direction: ltr;
+    font-weight: normal;
+  }
+  
+  .infoButton {
+    background: #155724;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    margin-top: 0.5rem;
+  }
+  
+  .infoButton:hover {
+    background: #0f3f1a;
+  }
+  
+  .contactRight {
+    flex: 2;
+    border-radius: 7px;
+    background: #28A745;
+    display: flex;
+    align-items: flex-end;
+    height: 100%;
+    position: relative;
+  }
+  
+  .promoImage {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    position: absolute;
+    left: 1.5rem;
+    bottom: 0;
+  }
+  
+  .promoText {
+    color: white;
+    text-align: right;
+    flex: 1;
+    margin-right: 5rem;
+    padding: 1.5rem;
+    align-self: center;
+  }
+  
+  .promoTitle {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+  
+  .torinoText {
+    color: #28A745;
+    font-weight: 800;
+  }
+  
+  .promoSubtitle {
+    font-size: 1.1rem;
+    font-weight: 400;
+    opacity: 0.9;
+  }
+  
+  @media (max-width: 768px) {
+    .contactPromo {
+      flex-direction: column;
+      height: auto;
+      margin: 2rem 1rem;
+    }
+    
+    .contactRight {
+      flex-direction: row;
+      align-items: center;
+      padding: 1rem;
+      min-height: 150px;
+    }
+    
+    .promoImage {
+      position: relative;
+      left: auto;
+      bottom: auto;
+      width: 100px;
+      height: 100px;
+    }
+    
+    .promoTitle {
+      font-size: 1.5rem;
+      text-align: center;
+    }
+    
+    .promoSubtitle {
+      font-size: 1rem;
+      text-align: center;
+    }
+    
+    .phoneNumber {
+      font-size: 1.3rem;
+    }
+  }

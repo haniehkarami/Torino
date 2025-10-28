@@ -1,0 +1,139 @@
+.features {
+    padding: 4rem 0;
+  }
+  
+  .featuresDivider {
+    height: 1px;
+    background: #e5e5e5;
+    margin:  3rem ;
+    width: 100%;
+  }
+  
+  .featuresGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+  
+  .featureCard {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+    transition: transform 0.3s ease;
+  }
+  
+  .featureCard:hover {
+    transform: translateY(-5px);
+  }
+  
+  .iconsContainer {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .mainIcon {
+    font-size: 2.5rem;
+    color: #155724;
+    transition: all 0.3s ease;
+  }
+  
+  .featureCard:hover .mainIcon {
+    color: #0f3f1a;
+    transform: scale(1.1);
+  }
+  
+  .textContent {
+    flex: 1;
+    text-align: right;
+  }
+  
+  .featureTitle {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #1a3a1a;
+    margin-bottom: 0.75rem;
+    line-height: 1.4;
+  }
+  
+  .featureDescription {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.7;
+  }
+  
+
+  @media (max-width: 768px) {
+    .featuresGrid {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+    
+    .featureCard {
+      gap: 1.25rem;
+      flex-direction: column;
+      text-align: center;
+      align-items: center;
+    }
+    
+    .iconsContainer {
+      width: 70px;
+      height: 70px;
+    }
+    
+    .mainIcon {
+      font-size: 2.2rem;
+    }
+    
+    .textContent {
+      text-align: center;
+    }
+    
+    .featureTitle {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+    }
+    
+    .featureDescription {
+      font-size: 0.9rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .features {
+      padding: 3rem 0;
+    }
+    
+    .featuresGrid {
+      gap: 2rem;
+      padding: 0 0.5rem;
+    }
+    
+    .featureCard {
+      gap: 1rem;
+    }
+    
+    .iconsContainer {
+      width: 60px;
+      height: 60px;
+    }
+    
+    .mainIcon {
+      font-size: 2rem;
+    }
+    
+    .featureTitle {
+      font-size: 1.1rem;
+    }
+    
+    .featureDescription {
+      font-size: 0.85rem;
+    }
+  }
